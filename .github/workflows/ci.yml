@@ -1,0 +1,24 @@
+name: Windows Build & Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Run workspace unit tests (Crypto, Protocol, UPnP, H.264)
+        run: cargo test --workspace
+      - name: Build LevPCTR.exe & LevPCTRSetup.exe (release)
+        run: |
+          New-Item -ItemType Directory -Force dist | Out-Null
+          cargo build --release -p levpctr-app
+          Copy-Item target\release\LevPCTR.exe dist\LevPCTR.exe -Force
+          cargo build --release -p levpctr-setup
+          Copy-Item target\release\LevPCTRSetup.exe dist\LevPCTRSetup.exe -Force
