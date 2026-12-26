@@ -16,17 +16,17 @@
 <br>
 
 <p align="center">
-  <a href="https://github.com/thelevi34/levpctr/releases/download/v1.0.0/LevPCTRSetup.exe">
+  <a href="https://github.com/LevXDev/levpctr/releases/download/v1.0.0/LevPCTRSetup.exe">
     <img src="docs/badges/btn-setup.svg" height="62" alt="Download Windows Installer (LevPCTRSetup.exe)">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/thelevi34/levpctr/releases/download/v1.0.0/LevPCTR.exe">
+  <a href="https://github.com/LevXDev/levpctr/releases/download/v1.0.0/LevPCTR.exe">
     <img src="docs/badges/btn-portable.svg" height="62" alt="Download Portable EXE (LevPCTR.exe)">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/thelevi34/levpctr/releases/latest"><b>Release v1.0.0</b></a> ·
+  <a href="https://github.com/LevXDev/levpctr/releases/latest"><b>Release v1.0.0</b></a> ·
   <a href="#why-levpctr-is-different">Why LevPCTR?</a> ·
   <a href="#zero-lag-architecture">Architecture</a> ·
   <a href="#quick-start-home-pc--café-pc">Quick Start</a> ·
@@ -83,13 +83,13 @@ flowchart LR
 ## Quick Start (Home PC → Café PC)
 
 ### 1. On Your Home PC (Once)
-1. Download and run [**`LevPCTRSetup.exe`**](https://github.com/thelevi34/levpctr/releases/download/v1.0.0/LevPCTRSetup.exe) — leave **`Install UAC Full-Access Service & Firewall rule`** checked so you can control UAC prompts and unlock Windows remotely.
+1. Download and run [**`LevPCTRSetup.exe`**](https://github.com/LevXDev/levpctr/releases/download/v1.0.0/LevPCTRSetup.exe) — leave **`Install UAC Full-Access Service & Firewall rule`** checked so you can control UAC prompts and unlock Windows remotely.
 2. Open **LevPCTR** and note two things from the left panel (**THIS PC**):
    - Your **Connection Address** (`Public IP:48210` if `UPnP Active` is green, or your **`Mesh VPN`** IP if you run free [Tailscale](https://tailscale.com) on both PCs — ideal when your home ISP uses CGNAT!).
    - Your **Access Password** (auto-generated or click **New** to rotate).
 
 ### 2. From a Café or Any Other Windows PC
-1. Run [**`LevPCTR.exe`**](https://github.com/thelevi34/levpctr/releases/download/v1.0.0/LevPCTR.exe) (portable `0.59 MB` — no installation needed!).
+1. Run [**`LevPCTR.exe`**](https://github.com/LevXDev/levpctr/releases/download/v1.0.0/LevPCTR.exe) (portable `0.59 MB` — no installation needed!).
 2. Enter your Home PC's **Address** and **Access Password** on the right panel.
 3. Choose your profile (**1080p · 60 FPS · 12 Mbps · Audio ON** by default — or `8 Mbps` for slower café Wi-Fi) and click **`Connect & Control`**!
 4. Inside the remote viewer: press **`F11`** for fullscreen, click **`Ctrl+Alt+Del`** to unlock a locked PC, or **`Clipboard`** to sync text instantly.
@@ -109,10 +109,10 @@ Requirements: Windows 10/11 x64 and Rust (`x86_64-pc-windows-msvc`). Zero extern
 
 ## Levser Rust Desktop Suite
 
-- **[LevPCTR](https://github.com/thelevi34/levpctr)** — Ultra-low-latency 1080p 60fps Windows Remote PC Control with full UAC access
-- **[Levroid Cast](https://github.com/thelevi34/levroid-cast)** — Free 1080p 60fps Android → Windows screen mirroring (Wi-Fi QR &amp; USB)
-- **[LevserCast](https://github.com/thelevi34/levser-cast)** — Free iPhone / iPad / Mac AirPlay 2 receiver for Windows (60fps GPU, zero Bonjour)
-- **[Levser Browser](https://github.com/thelevi34/levser-browser)** — Ultra-fast low-RAM Rust Windows browser with Brave `adblock-rust` &amp; Chrome extensions
+- **[LevPCTR](https://github.com/LevXDev/levpctr)** — Ultra-low-latency 1080p 60fps Windows Remote PC Control with full UAC access
+- **[Levroid Cast](https://github.com/LevXDev/levroid-cast)** — Free 1080p 60fps Android → Windows screen mirroring (Wi-Fi QR &amp; USB)
+- **[LevserCast](https://github.com/LevXDev/levser-cast)** — Free iPhone / iPad / Mac AirPlay 2 receiver for Windows (60fps GPU, zero Bonjour)
+- **[Levser Browser](https://github.com/LevXDev/levser-browser)** — Ultra-fast low-RAM Rust Windows browser with Brave `adblock-rust` &amp; Chrome extensions
 
 ---
 
